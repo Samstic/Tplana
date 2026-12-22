@@ -1,0 +1,6 @@
+{
+  "name": "Tplana",
+  "description": "An AI workspace that remembers the work behind conversations with project context and workflow planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
